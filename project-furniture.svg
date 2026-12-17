@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23282e"/><stop offset="1" stop-color="#111315"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C5A059" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="900" fill="url(#bg)"/><rect width="1200" height="900" fill="url(#grid)"/>
+<g fill="none" stroke="#C5A059" stroke-opacity=".75" stroke-width="3" stroke-linejoin="round">
+<path d="M220 420V300Q220 260 260 260H400Q440 260 440 300V420"/>
+<rect x="200" y="420" width="260" height="80" rx="14" fill="#C5A059" fill-opacity=".2"/>
+<path d="M230 500V620M430 500V620"/>
+<rect x="620" y="410" width="400" height="26" rx="4" fill="#C5A059" fill-opacity=".25"/>
+<path d="M660 436V640M980 436V640M660 520H980" stroke-opacity=".5"/>
+</g>
+<path d="M120 640H1080" stroke="#C5A059" stroke-opacity=".7" stroke-width="2"/>
+<text x="40" y="860" fill="#C5A059" fill-opacity=".65" font-family="sans-serif" font-size="22">Photo placeholder: Bespoke furniture and interior fit-outs</text>
+</svg>

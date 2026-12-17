@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23282e"/><stop offset="1" stop-color="#111315"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C5A059" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="900" fill="url(#bg)"/><rect width="1200" height="900" fill="url(#grid)"/>
+<g fill="#1d2228" stroke="#C5A059" stroke-opacity=".6" stroke-width="2"><rect x="380" y="180" width="440" height="560"/></g>
+<g stroke="#C5A059" stroke-opacity=".3"><path d="M380 270H820M380 360H820M380 450H820M380 540H820M380 630H820M470 180V740M560 180V740M650 180V740M740 180V740"/></g>
+<g stroke="#C5A059" stroke-opacity=".7" stroke-width="3" fill="none"><path d="M340 740V150M860 740V150M340 150H860M340 330H860M340 510H860M340 690H860"/><path d="M340 150L860 330M340 330L860 510M340 510L860 690" stroke-opacity=".35"/></g>
+<g fill="#E9C77E" fill-opacity=".35"><rect x="471" y="361" width="88" height="88"/><rect x="651" y="541" width="88" height="88"/></g>
+<path d="M200 740H1000" stroke="#C5A059" stroke-opacity=".7" stroke-width="2"/>
+<text x="40" y="860" fill="#C5A059" fill-opacity=".65" font-family="sans-serif" font-size="22">Photo placeholder: Renovations, Ikeja and mainland Lagos</text>
+</svg>

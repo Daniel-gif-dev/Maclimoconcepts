@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23282e"/><stop offset="1" stop-color="#111315"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C5A059" stroke-opacity=".08"/></pattern></defs>
+<rect width="1200" height="900" fill="url(#bg)"/><rect width="1200" height="900" fill="url(#grid)"/>
+<g stroke="#C5A059" stroke-opacity=".6" stroke-width="2" fill="none">
+<path d="M100 640H1100"/>
+<path d="M200 640V300M1000 640V300M200 300H1000"/>
+<path d="M200 340H1000M200 380H1000M200 420H1000" stroke-opacity=".3"/>
+<path d="M300 640V300M400 640V300M500 640V300M600 640V300M700 640V300M800 640V300M900 640V300" stroke-opacity=".18"/>
+</g>
+<g fill="#C5A059" fill-opacity=".4" stroke="#C5A059" stroke-opacity=".7" stroke-width="2">
+<rect x="280" y="590" width="190" height="50" rx="6"/><rect x="540" y="590" width="190" height="50" rx="6"/><rect x="800" y="590" width="150" height="50" rx="6"/>
+</g>
+<g fill="none" stroke="#C5A059" stroke-opacity=".6" stroke-width="2"><circle cx="1050" cy="560" r="40"/><path d="M1050 600V640"/></g>
+<rect x="100" y="640" width="1000" height="40" fill="#1d2228" stroke="#C5A059" stroke-opacity=".5"/>
+<text x="40" y="860" fill="#C5A059" fill-opacity=".65" font-family="sans-serif" font-size="22">Photo placeholder: Peau Saine Rooftop, Lekki</text>
+</svg>

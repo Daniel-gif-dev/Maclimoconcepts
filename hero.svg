@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23282e"/><stop offset="1" stop-color="#111315"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#C5A059" stroke-opacity=".08"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+<g fill="#1d2228" stroke="#C5A059" stroke-opacity=".55" stroke-width="1.5">
+<rect x="980" y="170" width="420" height="730"/>
+<rect x="700" y="440" width="300" height="460"/>
+<rect x="840" y="300" width="620" height="24" fill="#C5A059" fill-opacity=".55"/>
+</g>
+<g stroke="#C5A059" stroke-opacity=".28">
+<path d="M980 230H1400M980 290H1400M980 350H1400M980 410H1400M980 470H1400M980 530H1400M980 590H1400M980 650H1400M980 710H1400M980 770H1400M980 830H1400"/>
+<path d="M1050 170V900M1120 170V900M1190 170V900M1260 170V900M1330 170V900"/>
+<path d="M700 500H1000M700 560H1000M700 620H1000M700 680H1000M700 740H1000M700 800H1000M700 860H1000M760 440V900M820 440V900M880 440V900M940 440V900"/>
+</g>
+<g fill="#E9C77E" fill-opacity=".35"><rect x="1051" y="351" width="68" height="58"/><rect x="1191" y="471" width="68" height="58"/><rect x="1261" y="591" width="68" height="58"/><rect x="821" y="561" width="58" height="58"/><rect x="881" y="681" width="58" height="58"/></g>
+<path d="M0 900H1600" stroke="#C5A059" stroke-opacity=".6"/>
+<text x="40" y="880" fill="#C5A059" fill-opacity=".6" font-family="sans-serif" font-size="18">Hero image placeholder. Replace with a modern building or interior photograph.</text>
+</svg>
